@@ -1,0 +1,15 @@
+.banner {
+  background-color: pink;
+  background-image: url("../../images/background.jpg");
+  padding: 120px 0;
+}
+
+
+/* rarely ever put css on HTML elements */
+.banner h2 {
+  color: white;
+}
+
+.banner p {
+  color: white;
+}

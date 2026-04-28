@@ -1,4 +1,35 @@
 .container {
-  /* TODO */
+  width: 900px;
+  margin: 0 auto;
 }
 
+/* Media Query -> CSS based on the size of the screen */
+/* Portrait Phone */
+/* Media queries go at the end of the file */
+
+@media (min-width: 576px) {
+  .container {
+    width: 500px;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .container {
+    width: 600px;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .container {
+    width: 800px;
+  }
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  .container {
+    width: 900px;
+  }
+}
